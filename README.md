@@ -164,7 +164,7 @@ recordings joined with short pauses).
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [Mimvox-setup.exe](../../releases) | Run installer → launch Mimvox |
+| **Windows x64** | [Mimvox-setup-x64.exe](../../releases) | Run installer → launch Mimvox |
 | **Linux x64** | [Mimvox-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 | **macOS Apple Silicon** | [Mimvox-macOS-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 
