@@ -240,31 +240,31 @@ headless server and the MCP tools. The same consent and non-commercial rules app
 
 | Record | Train |
 | --- | --- |
-| !Recording a part of the Standard preset | !Training progress |
+| ![Recording a part of the Standard preset](docs/screenshots/record.png) | ![Training progress](docs/screenshots/train.png) |
 
 | Speak | Voices |
 | --- | --- |
-| !Typing text and playing it in your voice | !Your voices |
+| ![Typing text and playing it in your voice](docs/screenshots/speak.png) | ![Your voices](docs/screenshots/voices.png) |
 
 | Book | Book in three voices |
 | --- | --- |
-| !Reading a book into an audiobook, chapter by chapter | !A voice for the narrator, the men and the women, the speakers found by a local model |
+| ![Reading a book into an audiobook, chapter by chapter](docs/screenshots/book.png) | ![A voice for the narrator, the men and the women, the speakers found by a local model](docs/screenshots/book-voices.png) |
 
 | Redub | Subtitle video |
 | --- | --- |
-| !A video dubbed into English in your voice | !Subtitles over your photos, each starting at its own time |
+| ![A video dubbed into English in your voice](docs/screenshots/redub.png) | ![Subtitles over your photos, each starting at its own time](docs/screenshots/redub-subtitles.png) |
 
 | Design | Design takes |
 | --- | --- |
-| !Making a new voice from gender, age, pitch and accent | !Takes of new voices, one being kept as a voice |
+| ![Making a new voice from gender, age, pitch and accent](docs/screenshots/design.png) | ![Takes of new voices, one being kept as a voice](docs/screenshots/design-takes.png) |
 
 | Export as video | Settings |
 | --- | --- |
-| !Export as: a video with subtitles over photos | !Settings: the optional parts of the speech engine |
+| ![Export as: a video with subtitles over photos](docs/screenshots/usage-export-video.png) | ![Settings: the optional parts of the speech engine](docs/screenshots/settings.png) |
 
 | API | |
 | --- | --- |
-| !Settings: the local API for scripts and AI assistants | |
+| ![Settings: the local API for scripts and AI assistants](docs/screenshots/usage-settings-api.png) | |
 
 ---
 
